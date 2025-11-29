@@ -13,6 +13,5 @@ class translationResponse(BaseModel):
     sentiment: str
     score: int
     confidence: float
-
 class TokenData(BaseModel):
     user_id: int

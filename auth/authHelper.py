@@ -29,4 +29,4 @@ def get_current_user(token: str = Depends(api_key_cookie)):
         payload =jwt.decode(token,jwtSecret,algorithms='HS256')
         return payload
     except JWTError:
-        raise HTTPException(status_code=401,detail="user found")
+        raise HTTPException(status_code=401,detail="user not found")
